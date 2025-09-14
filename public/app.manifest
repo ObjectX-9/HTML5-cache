@@ -1,0 +1,30 @@
+CACHE MANIFEST
+# 版本 v1.0.1 - 更新时间戳以强制缓存更新
+
+CACHE:
+# 主要页面和资源
+/
+/index.html
+/vite.svg
+/offline.html
+
+# 开发环境的模块（在生产环境中会被打包）
+/src/main.tsx
+/src/App.tsx
+/src/components/OfflineDemo.tsx
+/src/components/Tutorial.tsx
+/src/components/CacheManager.tsx
+/src/styles/index.less
+/src/styles/App.less
+
+# 生产环境的静态资源（构建后的文件）
+# 注意：这些路径在构建后会自动生成
+
+NETWORK:
+# 总是需要网络访问的资源
+*
+
+FALLBACK:
+# 离线时的回退页面
+/ /offline.html
+/index.html /offline.html 
